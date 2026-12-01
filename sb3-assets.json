@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "repository": "kubohiroya/turbowarp-kamishibai-samples",
+  "files": [
+    {
+      "path": "stories/tutorial/tutorial-4.0.sb3",
+      "size": 7450744,
+      "sha256": "a479a61899d49d9c0ba6f8f931dff4c74f43fb3145fce17b01a6286d2ca528e8",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples/releases/download/sb3-20261130-a8e272e1/tutorial-4.0.sb3",
+      "runtime": {
+        "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+        "version": "4.0.54",
+        "commit": "536fa6ae71cf087e61a2072f653ec0bf25fc8536"
+      }
+    },
+    {
+      "path": "stories/tutorial/tutorial-blocks-4.0.sb3",
+      "size": 7630176,
+      "sha256": "c6ce34e755051181664f3998b5cc68617b2c6d23f2b37766f222773c3d60f833",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples/releases/download/sb3-20261130-a8e272e1/tutorial-blocks-4.0.sb3",
+      "runtime": {
+        "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+        "version": "4.0.54",
+        "commit": "536fa6ae71cf087e61a2072f653ec0bf25fc8536"
+      }
+    }
+  ]
+}
