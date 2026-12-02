@@ -4,7 +4,7 @@
   "version": "4.0.74",
   "published": true,
   "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.74",
-  "sourceIdentity": "a7cea5c382d100f5408873253c9c0637d7cf8aa68ed0f6cf1e5bc66f28e38e21",
+  "sourceIdentity": "80fe81f514bfca3cf180a740217e38af9397808829aff19352d985e6a914229e",
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
     "version": "4.0.74",
@@ -16,28 +16,28 @@
   },
   "license": {
     "spdx": "MPL-2.0",
-    "url": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/LICENSES.md"
+    "url": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/LICENSES.md"
   },
   "surfaces": {
-    "detailUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/",
-    "webUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/web-4.0/",
-    "sourceUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/story.kamishibai.yaml",
-    "sb3Url": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/tutorial-4.0.sb3",
-    "sb3BlocksUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/tutorial-blocks-4.0.sb3",
-    "starterUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/tutorial-story-starter-4.0.zip",
-    "additionKitUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/tutorial-story-addition-kit-4.0.zip",
-    "manifestUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-966ef65/public-surfaces.json"
+    "detailUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/",
+    "webUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/web-4.0/",
+    "sourceUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/story.kamishibai.yaml",
+    "sb3Url": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/tutorial-4.0.sb3",
+    "sb3BlocksUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/tutorial-blocks-4.0.sb3",
+    "starterUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/tutorial-story-starter-4.0.zip",
+    "additionKitUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/tutorial-story-addition-kit-4.0.zip",
+    "manifestUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.74-1224692/public-surfaces.json"
   },
   "artifacts": {
     "source": {
       "path": "story.kamishibai.yaml",
-      "size": 3242,
-      "sha256": "1b6901132940560db9be13f7d4e802ebd90e0353246e13f2a11dfde42a9263dd"
+      "size": 3405,
+      "sha256": "784697b6318165c4b4f63e106448b19b5b5ec8204e37acfbc4d8beccacc7b971"
     },
     "sb3": {
       "path": "tutorial-4.0.sb3",
-      "size": 7471611,
-      "sha256": "11b44aed0bd74e5a8b9bf5a6dc827aa0fd1a4a95112a1b7287e15f2203308301",
+      "size": 7472209,
+      "sha256": "9557792a4c90da65bd3af5b0b54bb23dbcc96c52774e90ebde14ee8b8f300f3c",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -46,8 +46,8 @@
     },
     "sb3Blocks": {
       "path": "tutorial-blocks-4.0.sb3",
-      "size": 7653125,
-      "sha256": "011c37aa6182505530e3e979318e9824b9609d38cde6af7d2880e3b514664488",
+      "size": 7654358,
+      "sha256": "96740fb104b6860b0b5f2423a9e5ffdfd57a13e0ed84cb925a431c357b9ef5e6",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -57,13 +57,13 @@
     "web": {
       "path": "web-4.0/index.html",
       "contentType": "text/html",
-      "size": 15515631,
-      "sha256": "7ec2477b3829eff6eb1ef9473f0a2ae6d720bc2d7247ab0e7ff2a9e3f5519290"
+      "size": 15516386,
+      "sha256": "ac4ff6fb0d7354eb49b55d07141b8eb702b2c0fd94394256ae5f2f4cd9893918"
     },
     "starter": {
       "path": "tutorial-story-starter-4.0.zip",
-      "size": 5916090,
-      "sha256": "a7a2badf36db48007c039a7e7fdba3a6dd234253b7cd8f70f8b16a69be41461b",
+      "size": 5916144,
+      "sha256": "c47ef26d887afb1614b608dc0be57158766277d37d74adb242390f53056ce58e",
       "entries": [
         "tutorial-story/LICENSES.md",
         "tutorial-story/README.md",
@@ -88,8 +88,8 @@
     },
     "additionKit": {
       "path": "tutorial-story-addition-kit-4.0.zip",
-      "size": 6912,
-      "sha256": "ba558523df5a85252d4cf2e3e56307c15c6d3f32fa930d6c8ec2986ca2cee53e",
+      "size": 6936,
+      "sha256": "120deadd25026ece868192f23cfaf2ede8eaf8a965eb26057c95a1deb13448d1",
       "entries": [
         "tutorial-story-addition-kit/LICENSES.md",
         "tutorial-story-addition-kit/README.md",
