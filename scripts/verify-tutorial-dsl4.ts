@@ -127,13 +127,18 @@ export async function verifyTutorialCandidate(
   );
   assert.equal(publicSurfaces.license?.spdx, 'MPL-2.0');
 
+  const {titleScreen, scenes: {'return-to-title': returnToTitle, ...lessonScenes}, ...lesson} = finalSource;
   const composed = {...starterSource, ...addition};
-  assert.deepEqual(composed, finalSource, 'Starter plus addition kit must equal the final story.');
+  assert.deepEqual(composed, {...lesson, scenes: lessonScenes},
+    'Starter plus addition kit must equal the lesson in the packaged story.');
+  assert.deepEqual(titleScreen, {title: '地震だ！頭を守ろう'});
+  assert.deepEqual(returnToTitle, [{broadcastMessageAndWait: 'kamishibaiReturnToTitle'}]);
   assert.deepEqual(Object.keys(finalSource.scenes), [
     'earthquake',
     'instruction',
     'protect',
     'success',
+    'return-to-title',
   ]);
   // 台本の中身は動的な YAML なので、参照する経路だけをここでほどく。
   const scene = (name: string): Record<string, unknown> =>

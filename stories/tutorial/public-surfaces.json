@@ -4,7 +4,7 @@
   "version": "4.0.74",
   "published": true,
   "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.74",
-  "sourceIdentity": "a7cea5c382d100f5408873253c9c0637d7cf8aa68ed0f6cf1e5bc66f28e38e21",
+  "sourceIdentity": "e2c6de177e01db155194502073cd19e046d3a735602cfdb9c93137023389a942",
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
     "version": "4.0.74",
@@ -31,13 +31,13 @@
   "artifacts": {
     "source": {
       "path": "story.kamishibai.yaml",
-      "size": 3242,
-      "sha256": "1b6901132940560db9be13f7d4e802ebd90e0353246e13f2a11dfde42a9263dd"
+      "size": 3367,
+      "sha256": "b3dd529b33da68ce2e9461c980cd672742b30e623d61ecb2a3873f14e8ad7b8a"
     },
     "sb3": {
       "path": "tutorial-4.0.sb3",
-      "size": 7471611,
-      "sha256": "11b44aed0bd74e5a8b9bf5a6dc827aa0fd1a4a95112a1b7287e15f2203308301",
+      "size": 7471974,
+      "sha256": "0197bbb03d5b1b72424052e127e784120a2fff8ed258bbe70c414bca6db3e3ec",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -46,8 +46,8 @@
     },
     "sb3Blocks": {
       "path": "tutorial-blocks-4.0.sb3",
-      "size": 7653125,
-      "sha256": "011c37aa6182505530e3e979318e9824b9609d38cde6af7d2880e3b514664488",
+      "size": 7654141,
+      "sha256": "c1424de46b6b4464abad91933d38df042b8d490d40c6d2351496174321dd68a7",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -57,8 +57,8 @@
     "web": {
       "path": "web-4.0/index.html",
       "contentType": "text/html",
-      "size": 15515631,
-      "sha256": "7ec2477b3829eff6eb1ef9473f0a2ae6d720bc2d7247ab0e7ff2a9e3f5519290"
+      "size": 15516051,
+      "sha256": "931a27716367abddaaff569d492b6910679279719e68940a1f2d4dd0a3862345"
     },
     "starter": {
       "path": "tutorial-story-starter-4.0.zip",

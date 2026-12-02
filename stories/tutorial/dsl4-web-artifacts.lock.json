@@ -4,14 +4,14 @@
   "input": {
     "profile": "dsl4-offline",
     "path": "tutorial-4.0.sb3",
-    "size": 7471611,
-    "sha256": "11b44aed0bd74e5a8b9bf5a6dc827aa0fd1a4a95112a1b7287e15f2203308301"
+    "size": 7471974,
+    "sha256": "0197bbb03d5b1b72424052e127e784120a2fff8ed258bbe70c414bca6db3e3ec"
   },
   "output": {
     "path": "web-4.0/index.html",
     "contentType": "text/html",
-    "size": 15515631,
-    "sha256": "7ec2477b3829eff6eb1ef9473f0a2ae6d720bc2d7247ab0e7ff2a9e3f5519290"
+    "size": 15516051,
+    "sha256": "931a27716367abddaaff569d492b6910679279719e68940a1f2d4dd0a3862345"
   },
   "packager": {
     "package": "@turbowarp/packager",

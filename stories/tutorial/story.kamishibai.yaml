@@ -1,4 +1,6 @@
 kamishibai: '4.0'
+titleScreen:
+  title: 地震だ！頭を守ろう
 
 controls:
   keymaps:
@@ -143,3 +145,6 @@ scenes:
         styles: [Dialogue]
         waitFor: advance
     - wait: 1
+
+  return-to-title:
+    - broadcastMessageAndWait: kamishibaiReturnToTitle

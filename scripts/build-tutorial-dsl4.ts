@@ -1,3 +1,4 @@
+import {installReturnToTitle} from './install-return-to-title.ts';
 import publication from '../site/publication.json' with {type: 'json'};
 import {simplifyPublishedDsl4Blocks} from './simplify-published-dsl4-blocks.ts';
 import assert from 'node:assert/strict';
@@ -447,7 +448,7 @@ export async function buildTutorialDsl4({
     });
     const actorBasePath = path.join(temporaryDirectory, 'actor-base.sb3');
     const builtPath = path.join(temporaryDirectory, 'runtime-built.sb3');
-    await writeFile(actorBasePath, withActors.archive);
+    await writeFile(actorBasePath, installReturnToTitle(withActors.archive));
     commandResult(
       process.execPath,
       [
