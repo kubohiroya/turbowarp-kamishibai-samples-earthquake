@@ -90,6 +90,8 @@ bubbleStyles:
     textStyle: default
     visualStyle: NORMAL
     textLocale: ja
+    maxWidth: 300
+    offset: [50, 0]
     reveal:
       unit: CHARACTER
       layout: RESERVED
