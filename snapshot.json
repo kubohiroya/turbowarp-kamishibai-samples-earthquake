@@ -1,0 +1,89 @@
+{
+  "edition": "editions/samples-291cec0",
+  "files": {
+    "LICENSE": {
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "size": 16726
+    },
+    "LICENSES.md": {
+      "sha256": "4e7ab42065268af5841f4fa771bc4b56bbf949bc09113446459e7e4935defb3e",
+      "size": 1526
+    },
+    "README.md": {
+      "sha256": "a3dc79442eadd19aec32fabd9db683d2a5694600f830b5172500f75c77db9c67",
+      "size": 6287
+    },
+    "card-scenes.gif": {
+      "sha256": "9c1af3b448a1c5adff65f8f4b463d23d0eaf2744fb2b05c1467d8b72c1009257",
+      "size": 82272
+    },
+    "card-scenes/01.webp": {
+      "sha256": "80d9d0ccc322b9d9a1be38d588c1a32b98a79f373dacc51884d05d78e227ae2a",
+      "size": 35554
+    },
+    "card-scenes/02.webp": {
+      "sha256": "92abac9c8a76b6c1e8c6e29464cfe635cd6b6bb70bf961f6a2fb1aa53b8b06b3",
+      "size": 35070
+    },
+    "card-scenes/03.webp": {
+      "sha256": "ccb174a3e904902cf97bc21b9374b974a7711a3a8afec7c8a34b022407a027ad",
+      "size": 32978
+    },
+    "card-scenes/04.webp": {
+      "sha256": "8104143d8d297724b463dd4e7989f8cc352ad940f602edc73727b46e077e4632",
+      "size": 16662
+    },
+    "card-scenes/05.webp": {
+      "sha256": "351655dbaf80fcccb536809f29254179d0f933fca364d8bd8cd1f0a3d07c7409",
+      "size": 33164
+    },
+    "catalog-entry.json": {
+      "sha256": "b994c83cd3ea7f2ef8b0805ace4061b4615b90628506608a816920e8760790da",
+      "size": 3416
+    },
+    "dsl4-artifacts.lock.json": {
+      "sha256": "68fc68c8f9550d7f0aef01fe28b77ea25b06609eeddfd26dcd1130fa3bbe99f9",
+      "size": 8772
+    },
+    "dsl4-web-artifacts.lock.json": {
+      "sha256": "aacff584874d344985d2563fa82f0340cfbf4d23f07f6079708f4edecf0a9520",
+      "size": 2001
+    },
+    "index.html": {
+      "sha256": "cff3945a5cea1dca98a9949089d394a5ed5d19b1f9332820bc9cdc319696213f",
+      "size": 2977
+    },
+    "public-surfaces.json": {
+      "sha256": "b27404a00b2f895012be7643a270a444ac5faac2ef73db03b3348b40d1afd03a",
+      "size": 4799
+    },
+    "publication.json": {
+      "sha256": "0e4c87fc23af1270a2b7fb5646e12384bbf6cd856e571f05bcf44d295cc8d7d5",
+      "size": 291
+    },
+    "story.kamishibai.yaml": {
+      "sha256": "1b6901132940560db9be13f7d4e802ebd90e0353246e13f2a11dfde42a9263dd",
+      "size": 3242
+    },
+    "tutorial-4.0.sb3": {
+      "sha256": "0568505221b32acd3841e9069c1790f1147197502a1534766454e87c763fc42f",
+      "size": 7468513
+    },
+    "tutorial-blocks-4.0.sb3": {
+      "sha256": "385a407531f948a2dcd57fa547ef5c47dc2dd3ea247f916e505a594379fa590a",
+      "size": 7648877
+    },
+    "tutorial-story-addition-kit-4.0.zip": {
+      "sha256": "ba558523df5a85252d4cf2e3e56307c15c6d3f32fa930d6c8ec2986ca2cee53e",
+      "size": 6912
+    },
+    "tutorial-story-starter-4.0.zip": {
+      "sha256": "a7a2badf36db48007c039a7e7fdba3a6dd234253b7cd8f70f8b16a69be41461b",
+      "size": 5916090
+    },
+    "web-4.0/index.html": {
+      "sha256": "32829bfc623d4620b4ac4831924c6a7c5bae10c31b0494fdf881b9400f049a24",
+      "size": 15501806
+    }
+  }
+}
