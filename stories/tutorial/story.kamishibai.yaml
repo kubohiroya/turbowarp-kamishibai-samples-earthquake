@@ -99,10 +99,16 @@ bubbleStyles:
     continueIndicator:
       frames: [DialogueNextA, DialogueNextB]
       frameIntervalSeconds: 0.24
+  NarrationAtTop:
+    placement: HEADER_LIKE
+    characterIntervalSeconds: 0.04
 
 scenes:
   earthquake:
     - stage: Classroom
+    - narration:
+        text: 授業中、教室がゆれ始めました。
+        waitFor: advance
     - Student.show:
         skin: StudentReady
         x: -90
@@ -136,6 +142,10 @@ scenes:
               sound: SuccessSound
   success:
     - stage: EarthquakeClassroom
+    - narration:
+        text: ゆれがおさまりました。
+        styles: [NarrationAtTop]
+        seconds: 2
     - Student.show:
         skin: ProtectHead
         x: 0

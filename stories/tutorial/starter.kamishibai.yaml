@@ -46,6 +46,9 @@ bubbleStyles:
 scenes:
   earthquake:
     - stage: Classroom
+    - narration:
+        text: 授業中、教室がゆれ始めました。
+        waitFor: advance
     - Student.show:
         skin: StudentReady
         x: -90
