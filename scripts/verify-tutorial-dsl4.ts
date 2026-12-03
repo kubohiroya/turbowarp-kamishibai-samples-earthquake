@@ -169,7 +169,7 @@ export async function verifyTutorialCandidate(
     scale: 65,
   });
   assert.equal(
-    successScene[2]?.['Student.say']?.text,
+    Object.values(successScene).find((action) => action['Student.say'])?.['Student.say']?.text,
     'できた！ 頭を守れたね。揺れがおさまるまで、そのまま待とう。',
   );
 
