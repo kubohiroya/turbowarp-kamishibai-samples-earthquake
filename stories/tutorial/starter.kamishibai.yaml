@@ -42,10 +42,18 @@ bubbleStyles:
     continueIndicator:
       frames: [DialogueNextA, DialogueNextB]
       frameIntervalSeconds: 0.24
+  Narration:
+    continueIndicator:
+      frames: [DialogueNextA, DialogueNextB]
+      frameIntervalSeconds: 0.24
 
 scenes:
   earthquake:
     - stage: Classroom
+    - narration:
+        text: 授業中、教室がゆれ始めました。
+        styles: [Narration]
+        waitFor: advance
     - Student.show:
         skin: StudentReady
         x: -90
