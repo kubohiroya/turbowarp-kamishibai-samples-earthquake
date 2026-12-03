@@ -1,0 +1,265 @@
+{
+  "formatVersion": 1,
+  "status": "published",
+  "version": "4.0.74",
+  "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.74",
+  "sourceIdentity": "80fe81f514bfca3cf180a740217e38af9397808829aff19352d985e6a914229e",
+  "runtime": {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.74",
+    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49",
+    "basePath": "app-base/kamishibai-4.0.74.sb3",
+    "baseSourceIdentity": "sha256:f9a7a40bf83cfde66b962938bf5d53880d7c4dc202a8fdcaac1369ca185f28e4",
+    "baseSize": 1646118,
+    "baseSha256": "47bf3fbecedb5f160c407c52286fc625564d7efa75d90014b83a044e56bc9f5c"
+  },
+  "blockAuthoring": {
+    "sourceSections": true,
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
+    "commit": "cab5b44368f9b12947e64ec3eaab94c9a21cde49"
+  },
+  "sb3Toolchain": {
+    "package": "@kubohiroya/sb3-toolchain",
+    "version": "0.28.0"
+  },
+  "sources": {
+    "complete": {
+      "path": "story.kamishibai.yaml",
+      "size": 3405,
+      "sha256": "784697b6318165c4b4f63e106448b19b5b5ec8204e37acfbc4d8beccacc7b971"
+    },
+    "starter": {
+      "path": "starter.kamishibai.yaml",
+      "size": 1108,
+      "sha256": "417993c7ba38beabc7e8435ccafbe308d99ac6bc2868c26d3bb1a9d64764e3ad"
+    },
+    "completeStructure": {
+      "assetIds": [
+        "DialogueNextA",
+        "DialogueNextB",
+        "CameraMirrorToMirrored",
+        "CameraMirrorToUnmirrored",
+        "CameraSelect",
+        "Classroom",
+        "StudentReady",
+        "EarthquakeClassroom",
+        "ProtectHead",
+        "SafetyPose",
+        "SuccessSound"
+      ],
+      "sceneIds": [
+        "earthquake",
+        "instruction",
+        "protect",
+        "success",
+        "return-to-title"
+      ]
+    },
+    "starterStructure": {
+      "assetIds": [
+        "DialogueNextA",
+        "DialogueNextB",
+        "Classroom",
+        "StudentReady"
+      ],
+      "sceneIds": [
+        "earthquake"
+      ]
+    },
+    "inputs": [
+      {
+        "path": "LICENSES.md",
+        "size": 1526,
+        "sha256": "4e7ab42065268af5841f4fa771bc4b56bbf949bc09113446459e7e4935defb3e"
+      },
+      {
+        "path": "README.md",
+        "size": 6287,
+        "sha256": "a3dc79442eadd19aec32fabd9db683d2a5694600f830b5172500f75c77db9c67"
+      },
+      {
+        "path": "addition-kit/README.md",
+        "size": 1145,
+        "sha256": "ff04daa0e9129e2c3405a574bdf9a6c5eea9f842a4a9e378c0cd727b3e7d6892"
+      },
+      {
+        "path": "addition-kit/add-background-and-actor.yml.txt",
+        "size": 1212,
+        "sha256": "b1988e4160f0f291ae29c3ec8b65cde22a0099750fa411e525dd71d2bc73795d"
+      },
+      {
+        "path": "addition-kit/add-pose-scene.yml.txt",
+        "size": 3280,
+        "sha256": "3a2d9a5d7da9468b6151ee6034a9b3e24f904ee12e35b34e710853c98dca7bce"
+      },
+      {
+        "path": "addition-kit/earthquake-classroom.svg",
+        "size": 1580,
+        "sha256": "67fc11a8d2232ab1ab237b14de9e86f1370928a67e9949e16c398b685a983985"
+      },
+      {
+        "path": "addition-kit/intentional-diagnostic.kamishibai.yaml.txt",
+        "size": 1070,
+        "sha256": "4a87ee9e600454198347c512c0b3b82334c695ff3f60015db92a397bad88f83d"
+      },
+      {
+        "path": "addition-kit/protect-head.svg",
+        "size": 1230,
+        "sha256": "e128724b4f82e059832ba56a3eff1f8df8f04177b37fb2b02215397c114cfce7"
+      },
+      {
+        "path": "classroom.svg",
+        "size": 1335,
+        "sha256": "50ceb201ee858fc0294279ac901285b6792c5417c9397435433f0c355e8dfef9"
+      },
+      {
+        "path": "earthquake-classroom.svg",
+        "size": 1580,
+        "sha256": "67fc11a8d2232ab1ab237b14de9e86f1370928a67e9949e16c398b685a983985"
+      },
+      {
+        "path": "next-a.svg",
+        "size": 130,
+        "sha256": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a"
+      },
+      {
+        "path": "next-b.svg",
+        "size": 130,
+        "sha256": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b"
+      },
+      {
+        "path": "project-assets-dsl4.yml",
+        "size": 928,
+        "sha256": "d5da32a89950e8b8acfd37bbfdc146f3f0f0f501b9a5fb70e45e719b9664d7c8"
+      },
+      {
+        "path": "project.source.json",
+        "size": 244,
+        "sha256": "2d3c170256724eff03637127dac4ce18b17393ea144aae5a06842027080adf79"
+      },
+      {
+        "path": "protect-head.svg",
+        "size": 1230,
+        "sha256": "e128724b4f82e059832ba56a3eff1f8df8f04177b37fb2b02215397c114cfce7"
+      },
+      {
+        "path": "safety-pose/metadata.json",
+        "size": 471,
+        "sha256": "6495de3e6dee4aa3a1275378b6570f21aa5b34bbbe3ebc36399ad50350a4330b"
+      },
+      {
+        "path": "safety-pose/model.json",
+        "size": 1435,
+        "sha256": "fd9f3f13857985eba87fb3a311ead4009536cff9175a752b2cdd5d3887130379"
+      },
+      {
+        "path": "safety-pose/weights.bin",
+        "size": 5897600,
+        "sha256": "670b1ef9064a9c42fc39a51689874c96e20cabeae4077168429186eab5c7ba50"
+      },
+      {
+        "path": "starter.kamishibai.yaml",
+        "size": 1108,
+        "sha256": "417993c7ba38beabc7e8435ccafbe308d99ac6bc2868c26d3bb1a9d64764e3ad"
+      },
+      {
+        "path": "starter/README.md",
+        "size": 795,
+        "sha256": "349e1d2a0c89388c7fb4ad266d2977322e99cb068631a2fd2a7ed31394261bc2"
+      },
+      {
+        "path": "starter/project.source.json",
+        "size": 104,
+        "sha256": "2d8fa0783c6907d5712e4f1baf8a07d860210594c9471f1c9be5c0280176c03e"
+      },
+      {
+        "path": "story.kamishibai.yaml",
+        "size": 3405,
+        "sha256": "784697b6318165c4b4f63e106448b19b5b5ec8204e37acfbc4d8beccacc7b971"
+      },
+      {
+        "path": "student-ready.svg",
+        "size": 1058,
+        "sha256": "287d34ac83bbaefbf737c2af8d3396df1f49b3e10089d6787d9204a353af3f21"
+      },
+      {
+        "path": "success.mp3",
+        "size": 6313,
+        "sha256": "ed9b0ce39b080a49f792de76774326a586676f67d0b180b4833ff79c09222935"
+      }
+    ]
+  },
+  "outputs": {
+    "sb3": {
+      "path": "tutorial-4.0.sb3",
+      "size": 7472209,
+      "sha256": "9557792a4c90da65bd3af5b0b54bb23dbcc96c52774e90ebde14ee8b8f300f3c",
+      "archiveEntryCount": 11,
+      "targetNames": [
+        "Stage",
+        "Student"
+      ]
+    },
+    "sb3Blocks": {
+      "path": "tutorial-blocks-4.0.sb3",
+      "size": 7654358,
+      "sha256": "96740fb104b6860b0b5f2423a9e5ffdfd57a13e0ed84cb925a431c357b9ef5e6",
+      "archiveEntryCount": 11,
+      "targetNames": [
+        "Stage",
+        "Student"
+      ]
+    },
+    "starter": {
+      "path": "tutorial-story-starter-4.0.zip",
+      "size": 5916144,
+      "sha256": "c47ef26d887afb1614b608dc0be57158766277d37d74adb242390f53056ce58e",
+      "entries": [
+        "tutorial-story/LICENSES.md",
+        "tutorial-story/README.md",
+        "tutorial-story/addition-kit/LICENSES.md",
+        "tutorial-story/addition-kit/README.md",
+        "tutorial-story/addition-kit/add-background-and-actor.yml.txt",
+        "tutorial-story/addition-kit/add-pose-scene.yml.txt",
+        "tutorial-story/addition-kit/earthquake-classroom.svg",
+        "tutorial-story/addition-kit/intentional-diagnostic.kamishibai.yaml.txt",
+        "tutorial-story/addition-kit/protect-head.svg",
+        "tutorial-story/classroom.svg",
+        "tutorial-story/next-a.svg",
+        "tutorial-story/next-b.svg",
+        "tutorial-story/project.source.json",
+        "tutorial-story/safety-pose/metadata.json",
+        "tutorial-story/safety-pose/model.json",
+        "tutorial-story/safety-pose/weights.bin",
+        "tutorial-story/story.kamishibai.yaml",
+        "tutorial-story/student-ready.svg",
+        "tutorial-story/success.mp3"
+      ]
+    },
+    "additionKit": {
+      "path": "tutorial-story-addition-kit-4.0.zip",
+      "size": 6936,
+      "sha256": "120deadd25026ece868192f23cfaf2ede8eaf8a965eb26057c95a1deb13448d1",
+      "entries": [
+        "tutorial-story-addition-kit/LICENSES.md",
+        "tutorial-story-addition-kit/README.md",
+        "tutorial-story-addition-kit/add-background-and-actor.yml.txt",
+        "tutorial-story-addition-kit/add-pose-scene.yml.txt",
+        "tutorial-story-addition-kit/earthquake-classroom.svg",
+        "tutorial-story-addition-kit/intentional-diagnostic.kamishibai.yaml.txt",
+        "tutorial-story-addition-kit/next-a.svg",
+        "tutorial-story-addition-kit/next-b.svg",
+        "tutorial-story-addition-kit/protect-head.svg"
+      ]
+    }
+  },
+  "license": {
+    "spdx": "MPL-2.0",
+    "path": "LICENSES.md"
+  },
+  "publication": {
+    "enabled": true,
+    "reason": "TurboWarp-Kamishibai 4.0.74 release artifacts are published and integrity-verified",
+    "issue": "https://github.com/kubohiroya/turbowarp-kamishibai-samples/issues/125"
+  }
+}
