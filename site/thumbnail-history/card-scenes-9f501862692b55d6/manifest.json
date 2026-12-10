@@ -1,0 +1,78 @@
+{
+  "formatVersion": 1,
+  "capturedAt": "2026-12-03",
+  "captureUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.76-fe086d9/web-4.0/",
+  "captureProjectUrl": null,
+  "sourceCommit": "f58c64e1fce24f1737b0a456bd5677ad3baa1789",
+  "method": "公開版の舞台を使用。台詞・カメラ・認識UIを停止し、台本に基づく撮影用の静止配置を一時適用。作品のSB3は変更しない。",
+  "frames": [
+    {
+      "title": true
+    },
+    {
+      "stage": "Classroom",
+      "actors": [
+        {
+          "name": "Student",
+          "skin": "StudentReady",
+          "x": -90,
+          "y": -55,
+          "scale": 58
+        }
+      ]
+    },
+    {
+      "stage": "EarthquakeClassroom",
+      "actors": [
+        {
+          "name": "Student",
+          "skin": "StudentReady",
+          "x": -90,
+          "y": -55,
+          "scale": 58
+        }
+      ]
+    },
+    {
+      "stage": "EarthquakeClassroom",
+      "actors": [
+        {
+          "name": "Student",
+          "skin": "ProtectHead",
+          "x": 0,
+          "y": -60,
+          "scale": 65
+        }
+      ]
+    }
+  ],
+  "encoding": {
+    "webp": "960x720, quality 85",
+    "gif": "480x360, 1600ms/frame, 64 colors, no dithering, loop"
+  },
+  "sourceFiles": {
+    "app-release.json": "d9f83f022f018f4937c3cb3cb3da44196b616c7b8eace514fc93e2c38f97372f",
+    "stories/tutorial/camera-mirror-to-mirrored.svg": "66fd2f0c03120041815b2349d70dc1c4c3103ae555a40e917ca015f6df51484e",
+    "stories/tutorial/camera-mirror-to-unmirrored.svg": "c0620ebf1f96f6a2e051b993fba4ba1a3bc9e29f914bc1ab80924033c0875b98",
+    "stories/tutorial/camera-select.svg": "3e7fbcb6e91702c5a043dd2d51d1b4c52d2cc2594376c7c2cdb36396bd6b5e1b",
+    "stories/tutorial/classroom.svg": "50ceb201ee858fc0294279ac901285b6792c5417c9397435433f0c355e8dfef9",
+    "stories/tutorial/dsl4-artifacts.lock.json": "6088d8c14ddec7ffd961fbc6ad6688de3c8b4560d391c2aebc8eb6fcb5a6c2b7",
+    "stories/tutorial/dsl4-web-artifacts.lock.json": "ba86ce0c79e74e130b6490dc39a6a5a41f2cf5202bb46dabdcade98c0a437932",
+    "stories/tutorial/earthquake-classroom.svg": "67fc11a8d2232ab1ab237b14de9e86f1370928a67e9949e16c398b685a983985",
+    "stories/tutorial/next-a.svg": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a",
+    "stories/tutorial/next-b.svg": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b",
+    "stories/tutorial/project-assets-dsl4.yml": "d5da32a89950e8b8acfd37bbfdc146f3f0f0f501b9a5fb70e45e719b9664d7c8",
+    "stories/tutorial/project.source.json": "2d3c170256724eff03637127dac4ce18b17393ea144aae5a06842027080adf79",
+    "stories/tutorial/protect-head.svg": "e128724b4f82e059832ba56a3eff1f8df8f04177b37fb2b02215397c114cfce7",
+    "stories/tutorial/starter.kamishibai.yaml": "ada8e40346b494da5e4f3ef21606e75c844c2f2e3548f0c47a7010933e8070f5",
+    "stories/tutorial/story.kamishibai.yaml": "8cdd162284ae2711bb3f2dda9780d70e357f1fbde581823c1f4a2f1a08bfef6a",
+    "stories/tutorial/student-ready.svg": "287d34ac83bbaefbf737c2af8d3396df1f49b3e10089d6787d9204a353af3f21"
+  },
+  "files": {
+    "card-scenes.gif": "b4504b8d35fe958b36ab6059b5a6bbdbc297cc8cb1d903f1a62c20fc84bd6e40",
+    "card-scenes/01.webp": "44c83ead49f63dfb34e03e9aa0211a9a86702ee3386879895b620ecbecfb7ff1",
+    "card-scenes/02.webp": "cda4c247f221f07548c1f2fb70ae25325d5b0c5d544effdf55f6af098f935404",
+    "card-scenes/03.webp": "7e6d0c0b5347bbaa5dcbaa74a94f4ee4ac1cbb6033c59591fbaaaae1bcf3e0f2",
+    "card-scenes/04.webp": "dbae63b4381f8bd9423d60174e9f5db5639674f5c8642d1a3aa26fdea2d1d0e9"
+  }
+}
