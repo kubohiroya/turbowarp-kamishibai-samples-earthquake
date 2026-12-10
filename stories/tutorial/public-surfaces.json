@@ -1,18 +1,18 @@
 {
   "formatVersion": 1,
   "status": "published",
-  "version": "4.0.76",
+  "version": "4.0.86",
   "published": true,
-  "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.76",
-  "sourceIdentity": "0cbe86e9a513c7f665cb8f56d04f0a97b4348d1e1c3bfe5b437652705e644852",
+  "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.86",
+  "sourceIdentity": "e0b6c927656ca1f660d7745b2ebfddddd639a10202ff2e4ba71f0b6ab5a06144",
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.76",
-    "commit": "224f5b504836d410831924781546bfc1a9fd1c74",
-    "basePath": "app-base/kamishibai-4.0.76.sb3",
-    "baseSourceIdentity": "sha256:f0a83684207512564109b93cc959087c0cfb88b9f6ca9741ef3fa9fa331b41ac",
-    "baseSize": 1649815,
-    "baseSha256": "870b25c0f175c6b989ca526f061298e67a0d9a1551279d6695b24e13726704a2"
+    "version": "4.0.86",
+    "commit": "ae3378e73393cee309b3a1debf1188b993609dac",
+    "basePath": "app-base/kamishibai-4.0.86.sb3",
+    "baseSourceIdentity": "sha256:3710f6a885743b5df0b3ecf1bca2b695e809f406d28e62591b8ec96fa2bb7322",
+    "baseSize": 1756439,
+    "baseSha256": "318cc7b53ae3134b767fe4d0d6f7f7c0a1435f662aa89fd553a36b7f6b94a8bd"
   },
   "license": {
     "spdx": "MPL-2.0",
@@ -31,13 +31,13 @@
   "artifacts": {
     "source": {
       "path": "story.kamishibai.yaml",
-      "size": 3895,
-      "sha256": "8cdd162284ae2711bb3f2dda9780d70e357f1fbde581823c1f4a2f1a08bfef6a"
+      "size": 4087,
+      "sha256": "928908ac932cd256f69ed2530e6906ce0b7129b96114f133d88348ddaa050735"
     },
     "sb3": {
       "path": "tutorial-4.0.sb3",
-      "size": 7474833,
-      "sha256": "ee4eb3a1ebfc1a9e7abbdf0e8b0069a9efb2247d6106d0d9a43ac55632d1e2ea",
+      "size": 7577016,
+      "sha256": "2b728c51087e8f30e79a17bdee990a91f62271475b32412b9182f352926dd8fc",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -46,8 +46,8 @@
     },
     "sb3Blocks": {
       "path": "tutorial-blocks-4.0.sb3",
-      "size": 7658586,
-      "sha256": "401af381f5c0fc92e78d9c3fc5ec22bc10b2d431e13af2898773da3d642f9b34",
+      "size": 7765527,
+      "sha256": "51dfafdf6feddb3506052c9eb769a183223c04cf3d41aef1c0c59720e790d254",
       "archiveEntryCount": 11,
       "targetNames": [
         "Stage",
@@ -57,13 +57,13 @@
     "web": {
       "path": "web-4.0/index.html",
       "contentType": "text/html",
-      "size": 15529271,
-      "sha256": "a49a9e9f5a396e9530700256846ec9fc564a74970cf3d44b07e64274e6593626"
+      "size": 15947617,
+      "sha256": "894c267b60ec35ff76e84534e2a61d2b38a4493c8bcdf6d479fa89cbe3ff8b86"
     },
     "starter": {
       "path": "tutorial-story-starter-4.0.zip",
-      "size": 5916355,
-      "sha256": "ee53000701d18acc3ad35c09760077d3099e6f291b7479c19082917ee02e94e8",
+      "size": 5916475,
+      "sha256": "3b8fa0ff269869f3037008c54f5fd264f252ad1783b07765adac687d38dd892b",
       "entries": [
         "tutorial-story/LICENSES.md",
         "tutorial-story/README.md",
