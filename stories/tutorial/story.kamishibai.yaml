@@ -1,6 +1,12 @@
 kamishibai: '4.0'
 titleScreen:
   title: 地震だ！頭を守ろう
+  scriptLicense: MPL-2.0
+  credits:
+    - title: 背景・人物のイラストと成功音
+      author: Hiroya Kubo
+      license: MPL-2.0
+      licenseUrl: https://www.mozilla.org/MPL/2.0/
 
 controls:
   keymaps:

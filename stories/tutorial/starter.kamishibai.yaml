@@ -1,4 +1,11 @@
 kamishibai: '4.0'
+titleScreen:
+  scriptLicense: MPL-2.0
+  credits:
+    - title: 背景・人物のイラスト
+      author: Hiroya Kubo
+      license: MPL-2.0
+      licenseUrl: https://www.mozilla.org/MPL/2.0/
 
 controls:
   keymaps:

@@ -128,10 +128,24 @@ export async function verifyTutorialCandidate(
   assert.equal(publicSurfaces.license?.spdx, 'MPL-2.0');
 
   const {titleScreen, scenes: {'return-to-title': returnToTitle, ...lessonScenes}, ...lesson} = finalSource;
-  const composed = {...starterSource, ...addition};
+  const {titleScreen: starterTitleScreen, ...starterLesson} = starterSource;
+  const composed = {...starterLesson, ...addition};
   assert.deepEqual(composed, {...lesson, scenes: lessonScenes},
     'Starter plus addition kit must equal the lesson in the packaged story.');
-  assert.deepEqual(titleScreen, {title: '地震だ！頭を守ろう'});
+  const assetCredit = {
+    author: 'Hiroya Kubo',
+    license: 'MPL-2.0',
+    licenseUrl: 'https://www.mozilla.org/MPL/2.0/',
+  };
+  assert.deepEqual(starterTitleScreen, {
+    scriptLicense: 'MPL-2.0',
+    credits: [{title: '背景・人物のイラスト', ...assetCredit}],
+  });
+  assert.deepEqual(titleScreen, {
+    title: '地震だ！頭を守ろう',
+    scriptLicense: 'MPL-2.0',
+    credits: [{title: '背景・人物のイラストと成功音', ...assetCredit}],
+  });
   assert.deepEqual(returnToTitle, [{broadcastMessageAndWait: 'kamishibaiReturnToTitle'}]);
   assert.deepEqual(Object.keys(finalSource.scenes), [
     'earthquake',

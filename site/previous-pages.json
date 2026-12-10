@@ -22,5 +22,11 @@
     "ref": "legacy/pages-app-4.0.74-1224692",
     "commit": "01567d0d355c20adefe4cefbbcf556e69a5a0339",
     "edition": "editions/app-4.0.74-1224692"
+  },
+  {
+    "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake.git",
+    "ref": "legacy/pages-app-4.0.76-fe086d9",
+    "commit": "9c5da363c081b93ef3d0ce6a6fc14920d7a68323",
+    "edition": "editions/app-4.0.76-fe086d9"
   }
 ]
