@@ -11,7 +11,7 @@ titleScreen:
 controls:
   keymaps:
     production:
-      Space: playback.togglePause
+      Space: navigation.nextAction
       KeyP: rehearsal.skipPose
       ArrowRight: rehearsal.skipAction
       ArrowDown: rehearsal.skipScene
