@@ -1,0 +1,73 @@
+kamishibai: '4.0'
+titleScreen:
+  scriptLicense: MPL-2.0
+  credits:
+    - title: 背景・人物のイラスト
+      author: Hiroya Kubo
+      license: MPL-2.0
+      licenseUrl: https://www.mozilla.org/MPL/2.0/
+
+controls:
+  keymaps:
+    production:
+      Space: rehearsal.skipPose
+      ArrowRight: rehearsal.skipAction
+      ArrowDown: rehearsal.skipScene
+
+assets:
+  DialogueNextA: {kind: image, file: next-a.svg}
+  DialogueNextB: {kind: image, file: next-b.svg}
+  Classroom:
+    kind: backdrop
+    file: classroom.svg
+  StudentReady:
+    kind: costume
+    target: Student
+    file: student-ready.svg
+
+actors:
+  Student: StudentReady
+
+cover:
+  backdrop: Classroom
+
+recognition:
+  navigation:
+    allowSkip: true
+
+bubbleStyles:
+  Dialogue:
+    textStyle: default
+    visualStyle: NORMAL
+    textLocale: ja
+    maxWidth: 300
+    offset: [50, 0]
+    reveal:
+      unit: CHARACTER
+      layout: RESERVED
+      intervalSeconds: 0.035
+    continueIndicator:
+      frames: [DialogueNextA, DialogueNextB]
+      frameIntervalSeconds: 0.24
+  Narration:
+    continueIndicator:
+      frames: [DialogueNextA, DialogueNextB]
+      frameIntervalSeconds: 0.24
+
+scenes:
+  earthquake:
+    - stage: Classroom
+    - narration:
+        text: 授業中、教室がゆれ始めました。
+        styles: [Narration]
+        waitFor: advance
+    - Student.show:
+        skin: StudentReady
+        x: -90
+        y: -55
+        scale: 58
+    - Student.say:
+        text: なにがおきたの？
+        seconds: 2
+        styles: [Dialogue]
+        waitFor: advance

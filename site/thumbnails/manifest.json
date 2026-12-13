@@ -51,22 +51,22 @@
     "gif": "480x360, 1600ms/frame, 64 colors, no dithering, loop"
   },
   "sourceFiles": {
-    "app-release.json": "c2c052de83e16ac912235d6cbab9525249ce3e3eba483d377624de0c647ee315",
     "stories/tutorial/camera-mirror-to-mirrored.svg": "66fd2f0c03120041815b2349d70dc1c4c3103ae555a40e917ca015f6df51484e",
     "stories/tutorial/camera-mirror-to-unmirrored.svg": "c0620ebf1f96f6a2e051b993fba4ba1a3bc9e29f914bc1ab80924033c0875b98",
     "stories/tutorial/camera-select.svg": "3e7fbcb6e91702c5a043dd2d51d1b4c52d2cc2594376c7c2cdb36396bd6b5e1b",
     "stories/tutorial/classroom.svg": "50ceb201ee858fc0294279ac901285b6792c5417c9397435433f0c355e8dfef9",
-    "stories/tutorial/dsl4-artifacts.lock.json": "079b697aac29c28c8ff86f41e22e8a7b80cf9367ed19c4aff9ae126fef139fa5",
-    "stories/tutorial/dsl4-web-artifacts.lock.json": "2c8c196d8ec16b9e7c24209369a27755f1d48b51a10e28b9b6a24d57259f4f3e",
     "stories/tutorial/earthquake-classroom.svg": "67fc11a8d2232ab1ab237b14de9e86f1370928a67e9949e16c398b685a983985",
     "stories/tutorial/next-a.svg": "7cbeacd1a0ed3fd9d95e46afd1a7fb7fa47ebadd02095ecdcfd13b9b86bd4f4a",
     "stories/tutorial/next-b.svg": "826b0cf1aa3d07eac2aed52f9a1f748c5471a2b2554b3a94f8dbf3f94346178b",
     "stories/tutorial/project-assets-dsl4.yml": "d5da32a89950e8b8acfd37bbfdc146f3f0f0f501b9a5fb70e45e719b9664d7c8",
     "stories/tutorial/project.source.json": "2d3c170256724eff03637127dac4ce18b17393ea144aae5a06842027080adf79",
     "stories/tutorial/protect-head.svg": "e128724b4f82e059832ba56a3eff1f8df8f04177b37fb2b02215397c114cfce7",
-    "stories/tutorial/starter.kamishibai.yaml": "96466175858106923d05bf9bf309144444d0996b16c552d343c49de4b04b835f",
-    "stories/tutorial/story.kamishibai.yaml": "928908ac932cd256f69ed2530e6906ce0b7129b96114f133d88348ddaa050735",
-    "stories/tutorial/student-ready.svg": "287d34ac83bbaefbf737c2af8d3396df1f49b3e10089d6787d9204a353af3f21"
+    "stories/tutorial/student-ready.svg": "287d34ac83bbaefbf737c2af8d3396df1f49b3e10089d6787d9204a353af3f21",
+    "site/thumbnails/capture-inputs/app-release.json": "c2c052de83e16ac912235d6cbab9525249ce3e3eba483d377624de0c647ee315",
+    "site/thumbnails/capture-inputs/stories/tutorial/starter.kamishibai.yaml": "96466175858106923d05bf9bf309144444d0996b16c552d343c49de4b04b835f",
+    "site/thumbnails/capture-inputs/stories/tutorial/story.kamishibai.yaml": "928908ac932cd256f69ed2530e6906ce0b7129b96114f133d88348ddaa050735",
+    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-artifacts.lock.json": "079b697aac29c28c8ff86f41e22e8a7b80cf9367ed19c4aff9ae126fef139fa5",
+    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-web-artifacts.lock.json": "2c8c196d8ec16b9e7c24209369a27755f1d48b51a10e28b9b6a24d57259f4f3e"
   },
   "files": {
     "card-scenes.gif": "fbbd3c8a14d4d5a4f2881168c9835d52e48232336c55b038108fc7852dfeda6c",
