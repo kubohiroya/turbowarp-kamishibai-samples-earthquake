@@ -57,4 +57,4 @@ await writeFile(path.join(pages, '.nojekyll'), '');
 await writeFile(path.join(pages, 'index.html'), details);
 
 await retainPreviousPages(projectRoot, pages);
-await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く');
+await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く', thumbnails.href);
