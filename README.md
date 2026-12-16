@@ -8,6 +8,8 @@ TurboWarp 紙芝居の公式サンプルです。DSL 4.0 チュートリアル�
 
 [作品の説明](stories/tutorial/README.md) · [作品の公開ページ](https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/) · [公開カタログ](https://kubohiroya.github.io/turbowarp-kamishibai-samples/stories/tutorial/)
 
+**公開方式**：GitHub Actions（`.github/workflows/verify.yml`）が、`main` へのマージ時にビルド・検証して GitHub Pages へ自動公開します。`gh-pages` ブランチは使いません。方式の選び方はカタログの[公開方式の方針](https://github.com/kubohiroya/turbowarp-kamishibai-samples/blob/main/AGENTS.md#作品リポジトリのpages公開方式)に従います。
+
 ## ビルド
 
 Node.js と pnpm を用意し、`app-release.json` のコミットで TurboWarp 紙芝居 App をチェックアウトします。App で `pnpm install --frozen-lockfile` と `pnpm run build:lib` を実行します。
