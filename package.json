@@ -12,7 +12,9 @@
     "fetch:inputs": "node scripts/fetch-release-inputs.ts",
     "build": "node scripts/build-publication.ts",
     "pack:publication": "node scripts/pack-work-publication.ts tutorial-earthquake-safety stories/tutorial dist/stories/tutorial .tmp/publication",
-    "update:locks": "node scripts/update-tutorial-dsl4.ts"
+    "update:locks": "node scripts/update-tutorial-dsl4.ts",
+    "previous-pages:status": "node scripts/previous-pages.ts status",
+    "previous-pages:publish": "node scripts/previous-pages.ts publish"
   },
   "dependencies": {
     "fflate": "0.8.3"

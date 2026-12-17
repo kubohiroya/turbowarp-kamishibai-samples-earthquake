@@ -3,6 +3,8 @@ import {cp, mkdir, readFile, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 
 import {publishLatestPages} from './latest-pages.ts';
+import {publishEditionPages, renderEditionHistory} from './edition-pages.ts';
+import {readPreviousEditions} from './previous-pages.ts';
 import {retainPreviousPages} from './retain-pages.ts';
 import {readThumbnailGallery} from './thumbnail-gallery.ts';
 import {projectRoot, readAppRelease} from './app-dependency.ts';
@@ -17,6 +19,7 @@ const publication = JSON.parse(await readFile(path.join(projectRoot, 'site/publi
   workSourceCommit: string;
 };
 const thumbnails = await readThumbnailGallery(projectRoot);
+const previousEditions = await readPreviousEditions(projectRoot);
 const pages = path.join(projectRoot, 'dist/pages');
 const output = path.join(pages, publication.edition);
 const built = path.join(projectRoot, 'dist/stories', publication.story);
@@ -25,6 +28,8 @@ async function renderPage(filename: string): Promise<string> {
   return (await readFile(path.join(projectRoot, 'site', filename), 'utf8'))
     .replaceAll('{{appVersion}}', app.version)
     .replaceAll('{{edition}}', publication.edition)
+    .replaceAll('{{editionPath}}', path.posix.basename(publication.edition) + '/')
+    .replaceAll('{{previousEditions}}', renderEditionHistory(previousEditions))
     .replaceAll('{{thumbnailPath}}', thumbnails.href)
     .replaceAll(/<!-- edit:([a-z0-9.-]+\.sb3) -->/gu, (_placeholder, project: string) =>
       renderEditorButton(new URL(project, publication.publicUrl).href));
@@ -46,6 +51,9 @@ await cp(built, output, {recursive: true});
 await cp(path.join(projectRoot, 'LICENSE'), path.join(output, 'LICENSE'));
 await cp(path.join(projectRoot, 'site/publication.json'), path.join(output, 'publication.json'));
 await writeFile(path.join(output, 'index.html'), html);
+await retainPreviousPages(projectRoot, pages);
+await publishEditionPages(pages, publication, previousEditions, 'web-4.0/index.html');
+
 for (const [page, directory] of [[html, output], [details, pages]] as const) {
   for (const match of page.matchAll(/(?:href|src|srcset)="([a-z0-9./-]+)"/giu)) {
     const target = match[1]!;
@@ -56,5 +64,4 @@ for (const [page, directory] of [[html, output], [details, pages]] as const) {
 await writeFile(path.join(pages, '.nojekyll'), '');
 await writeFile(path.join(pages, 'index.html'), details);
 
-await retainPreviousPages(projectRoot, pages);
 await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く', thumbnails.href);
