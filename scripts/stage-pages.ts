@@ -1,3 +1,4 @@
+import {publishLoaderProjects} from './publish-loader-projects.ts';
 import assert from 'node:assert/strict';
 import {cp, mkdir, readFile, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
@@ -65,3 +66,5 @@ await writeFile(path.join(pages, '.nojekyll'), '');
 await writeFile(path.join(pages, 'index.html'), details);
 
 await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く', thumbnails.href);
+
+await publishLoaderProjects(pages, publication.publicUrl, (await readAppRelease()).version, ['dsl4-artifacts.lock.json']);
