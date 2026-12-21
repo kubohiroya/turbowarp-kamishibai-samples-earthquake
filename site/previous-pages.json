@@ -90,6 +90,7 @@
     "ref": "legacy/pages-app-4.0.103-e26d637",
     "commit": "d38c72867c4e85470c78278f1a82e3718e1b5d17",
     "edition": "editions/app-4.0.103-e26d637",
+    "retainUrl": true,
     "archive": {
       "name": "pages-app-4.0.103-e26d637.zip",
       "size": 31024716,
