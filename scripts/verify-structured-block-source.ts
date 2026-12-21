@@ -172,10 +172,10 @@ export function verifyStructuredBlockSource(
     entry.blocks?.some((block) => block.opcode === 'useSection'),
   );
   const section = info?.blocks?.find((block) => block.opcode === 'useSection');
+  // App 4.0.105 shows the section block by default; only the page can hide it
+  // (data-dsl4-block-sections="false"), so it no longer follows the loaded project.
   assert(
-    section && section.hideFromPalette === !(legacy ||
-      project.targets.some(target => Object.values(target.blocks).some(block =>
-        block.opcode === authoringPrefix + 'useSection'))),
+    section && section.hideFromPalette === false,
     'Source section palette visibility must match the build configuration.',
   );
   assert.equal(section.blockType, 'command');
