@@ -17,6 +17,7 @@ import {setTimeout as delay} from 'node:timers/promises';
 import {strFromU8, strToU8, unzipSync, zipSync} from 'fflate';
 
 import {arrangeSb3} from './arrange-sb3.ts';
+import {estimateSize, placeSettingsHats} from './settings-hat-layout.ts';
 import type {ScratchProject} from './scratch.ts';
 
 // The same fixed timestamp as the SB3 toolchain's deterministic archives (local 1980-01-01).
@@ -132,6 +133,18 @@ export async function measureStageLayout(bytes: Uint8Array, label: string): Prom
   }
 }
 
+/**
+ * Put each document's script back beside its 「紙芝居の設定」 hat after the editor's clean-up,
+ * by the App's rule (see settings-hat-layout.ts). A layout without settings hats is unchanged.
+ */
+function keepSettingsBesideScripts(bytes: Uint8Array, layout: StageLayout): StageLayout {
+  const {blocks} = stageOf(JSON.parse(strFromU8(unzipSync(bytes)['project.json']!)) as ScratchProject);
+  const places = placeSettingsHats(blocks, (id) => estimateSize(blocks, id), (id) => layout.scripts[id]!);
+  if (!places) return layout;
+  assert.equal(Object.keys(layout.comments).length, 0, 'Moving Stage comments with their scripts is not supported.');
+  return {...layout, scripts: Object.fromEntries(Object.keys(layout.scripts).map((id) => [id, places[id]!]))};
+}
+
 /** Where the layout of the SB3 named `sb3Name` is recorded: beside it, in `directory`. */
 export function stageLayoutPath(directory: string, sb3Name: string): string {
   assert(sb3Name.endsWith('.sb3'), `Expected an SB3 name: ${sb3Name}`);
@@ -153,7 +166,7 @@ export async function layOutStageScripts(
   const label = path.basename(layoutPath).replace(/\.stage-layout\.json$/u, '.sb3');
   const arranged = arrangeSb3(bytes);
   if (writeLock) {
-    const layout = await measureStageLayout(arranged, label);
+    const layout = keepSettingsBesideScripts(arranged, await measureStageLayout(arranged, label));
     await writeFile(layoutPath, `${JSON.stringify(layout, null, 2)}\n`);
     return applyStageLayout(arranged, layout, label);
   }
