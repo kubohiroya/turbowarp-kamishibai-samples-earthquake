@@ -4,24 +4,24 @@
   "files": [
     {
       "path": "stories/tutorial/tutorial-4.0.sb3",
-      "size": 7612370,
-      "sha256": "0e576d45056afad21faa550cd69572c4b970051eaad09f41a4d020a3d22b3d8e",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake/releases/download/sb3-20261221-0e576d45/tutorial-4.0.sb3",
+      "size": 7627180,
+      "sha256": "b2825183adccd2f99529c8697f96c4f7fb0152312a5d8c04c6cbd8aae62f55d7",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake/releases/download/sb3-20261222-b2825183/tutorial-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.116",
-        "commit": "764d451cb67affab84d6eefe1eba621107834124"
+        "version": "4.0.124",
+        "commit": "2448902574daa601cb199a384a94fc3738674f4b"
       }
     },
     {
       "path": "stories/tutorial/tutorial-blocks-4.0.sb3",
-      "size": 7806976,
-      "sha256": "81ef23589944702ee478b5559ac7a482a47b684728c8be57787c2464e8b91a5a",
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake/releases/download/sb3-20261221-0e576d45/tutorial-blocks-4.0.sb3",
+      "size": 7823933,
+      "sha256": "de4848c2269a96dcd23c3e59086b476bbe8ff17a253f5b5987865e8e284926df",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake/releases/download/sb3-20261222-b2825183/tutorial-blocks-4.0.sb3",
       "runtime": {
         "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
-        "version": "4.0.116",
-        "commit": "764d451cb67affab84d6eefe1eba621107834124"
+        "version": "4.0.124",
+        "commit": "2448902574daa601cb199a384a94fc3738674f4b"
       }
     }
   ]

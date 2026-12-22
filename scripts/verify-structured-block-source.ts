@@ -251,7 +251,7 @@ export function verifyStructuredBlockSource(
     return block;
   }
 
-  function declarations(parent: string, id: string | null | undefined, config = false) {
+  function declarations(parent: string, id: string | null | undefined, config = false, settings = false) {
     while (id) {
       const block = connected(id, parent);
       if (block.opcode === runtimePrefix + 'yamlLineComment') {
@@ -274,7 +274,7 @@ export function verifyStructuredBlockSource(
         visited.add(moduleId);
         declarations(moduleId, module.next);
       } else if (block.opcode === `${authoringPrefix}scene`) {
-        assert(!config, 'Scenes must stay under the root script hat.');
+        assert(!config && !settings, 'Scenes must stay under the root script hat.');
         const sceneId = block.inputs?.SCENE?.[1]?.[1] as string;
         sceneIds.push(sceneId);
         const sourceScene = story.scenes?.[sceneId];
@@ -439,6 +439,29 @@ export function verifyStructuredBlockSource(
   for (const [id, config] of configHats) {
     visited.add(id);
     declarations(id, config.next, true);
+  }
+  // App 4.0.118 puts the settings and actors of each document under their own
+  // 「紙芝居の設定」 hat (embeddedYamlConfig), beside the document's script hat.
+  const documents = new Set(
+    Object.values(blocks)
+      .filter((block) => block.opcode === `${runtimePrefix}embeddedYaml` && block.topLevel === true)
+      .map((block) => block.fields?.DOCUMENT?.[0]),
+  );
+  const settingsHats = Object.entries(blocks).filter(
+    ([, block]) => block.opcode === `${runtimePrefix}embeddedYamlConfig`,
+  );
+  assert(explicitRoot || settingsHats.length === 0, 'Settings hats belong to embedded YAML documents.');
+  for (const [id, settings] of settingsHats) {
+    assert.equal(settings.topLevel, true, `Settings hat ${id} must start its own script.`);
+    assert.equal(settings.parent, null);
+    assert(documents.has(settings.fields?.DOCUMENT?.[0]), `Settings hat ${id} must name a document script.`);
+    assert.equal(
+      settingsHats.filter(([, other]) => other.fields?.DOCUMENT?.[0] === settings.fields?.DOCUMENT?.[0]).length,
+      1,
+      'Each document must have at most one settings hat.',
+    );
+    visited.add(id);
+    declarations(id, settings.next, false, true);
   }
   declarations(hatId, hat.next);
   for (const [id, block] of Object.entries(blocks)) {
