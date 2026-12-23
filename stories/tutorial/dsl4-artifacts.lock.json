@@ -20,7 +20,7 @@
   },
   "sb3Toolchain": {
     "package": "@kubohiroya/sb3-toolchain",
-    "version": "0.35.3"
+    "version": "0.39.0"
   },
   "sources": {
     "complete": {
