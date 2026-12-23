@@ -17,10 +17,10 @@
     "previous-pages:publish": "node scripts/previous-pages.ts publish"
   },
   "dependencies": {
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "devDependencies": {
-    "@kubohiroya/sb3-toolchain": "^0.35.3",
+    "@kubohiroya/sb3-toolchain": "^0.39.0",
     "@kubohiroya/turbowarp-sb3-save-format": "0.8.6",
     "@turbowarp/packager": "3.13.0",
     "playwright": "1.65.1",
