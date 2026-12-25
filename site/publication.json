@@ -1,9 +1,9 @@
 {
   "title": "地震だ！頭を守ろう",
   "story": "tutorial",
-  "edition": "editions/app-4.0.124-e802e55",
-  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.124-e802e55/",
+  "edition": "editions/app-4.0.132-0f535aa",
+  "publicUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.132-0f535aa/",
   "samplesSourceCommit": "9b1a5a421eb7ea7acac58d29c62ec20c2b93b0bf",
-  "appVersion": "4.0.124",
-  "workSourceCommit": "e802e5519a86adb963ac17859263c63e7d414b81"
+  "appVersion": "4.0.132",
+  "workSourceCommit": "0f535aa3eafa2f0371d58d51f3aa1b0c815c794e"
 }
