@@ -14,6 +14,7 @@
     "pack:publication": "node scripts/pack-work-publication.ts tutorial-earthquake-safety stories/tutorial dist/stories/tutorial .tmp/publication",
     "update:locks": "node scripts/update-tutorial-dsl4.ts",
     "previous-pages:status": "node scripts/previous-pages.ts status",
+    "previous-pages:record": "node scripts/release-previous-pages.ts --record",
     "previous-pages:publish": "node scripts/previous-pages.ts publish"
   },
   "dependencies": {
