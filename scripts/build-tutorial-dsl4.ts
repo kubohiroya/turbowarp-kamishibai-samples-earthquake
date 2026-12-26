@@ -25,6 +25,7 @@ import {verifyStructuredBlockSource} from './verify-structured-block-source.ts';
 import type {DependencyRecord, Dsl4StoryConfig, Dsl4Limits} from './story-config.ts';
 import {assertSameBytes} from './same-bytes.ts';
 import {arrangeSb3} from './arrange-sb3.ts';
+import {showScriptAsBlocks} from './show-script-as-blocks.ts';
 import {layOutStageScripts, stageLayoutPath} from './stage-layout.ts';
 
 interface SourceStructure {
@@ -479,9 +480,10 @@ export async function buildTutorialDsl4({
       ],
       {cwd: kamishibaiRoot},
     );
-    const canonicalBytes = arrangeSb3(await canonicalizeSb3(
-      builtPath,
-      path.join(temporaryDirectory, 'canonical-source'),
+    // Open the distributed story as blocks; the embedded YAML and its playback stay the same.
+    const canonicalBytes = arrangeSb3(await showScriptAsBlocks(
+      await canonicalizeSb3(builtPath, path.join(temporaryDirectory, 'canonical-source')),
+      kamishibaiRoot,
     ));
     const project = inspectProject(canonicalBytes);
     const blocksPath = path.join(temporaryDirectory, 'block-source.sb3');
