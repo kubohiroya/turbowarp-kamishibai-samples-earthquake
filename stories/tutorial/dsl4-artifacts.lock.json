@@ -3,7 +3,7 @@
   "status": "published",
   "version": "4.0.132",
   "releaseDependency": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.132",
-  "sourceIdentity": "a64222201569071359cd54749384f6e0d29e02c99d518ba74cc395be48873fa0",
+  "sourceIdentity": "963792435314dda604b2dd94e2c3a79f9c79c09103ad43eb665aa2937011f546",
   "runtime": {
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-app",
     "version": "4.0.132",
@@ -74,8 +74,8 @@
       },
       {
         "path": "README.md",
-        "size": 6287,
-        "sha256": "a3dc79442eadd19aec32fabd9db683d2a5694600f830b5172500f75c77db9c67"
+        "size": 6390,
+        "sha256": "0ccd8754b193b9ba11b61c161feead2a22ede01ff56cbba663e12955cc1bbc87"
       },
       {
         "path": "addition-kit/README.md",
