@@ -14,7 +14,7 @@ docs側はその公開surfaceを使ってcaptureとチュートリアルpublicat
 - `starter.kamishibai.yaml`: starter ZIPへ`story.kamishibai.yaml`として収録する初期版
 - `addition-kit/`: 揺れている教室、頭を守る見本、YAML断片
 - `safety-pose/`: 「頭を守る」ラベルを含む検証済みポーズモデル
-- `tutorial-4.0.sb3`: 完成版の自己完結SB3
+- `tutorial-4.0.sb3`: 完成版の自己完結SB3。最初からブロックで開き、文書のアイコンからYAML表示へ切り替えられます
 - `tutorial-blocks-4.0.sb3`: 各場面と命令を個別のTurboWarpブロックとして持ち、編集・再生できるSB3。
   Stage上の名前が空の台本をルートとして起動時に読み取り、タイトルを閉じるとその物語を開始します。
   編集後に開始し直すと変更が反映されます。file素材のモデルやアイコンは対応するアセットバンドルとして同梱します。`pnpm verify`は、ここから書き戻したYAMLが`story.kamishibai.yaml`と同じ意味であることを

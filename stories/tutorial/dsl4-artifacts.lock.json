@@ -192,8 +192,8 @@
   "outputs": {
     "sb3": {
       "path": "tutorial-4.0.sb3",
-      "size": 7634861,
-      "sha256": "b3db464b8dead3ba0780a23e50efdff14064b60609413a19ea71123b6fe58668",
+      "size": 7637584,
+      "sha256": "90ebafd555d66240a0c38115b21bf66266abbb22fce823dad7e1576d1d245853",
       "archiveEntryCount": 7,
       "targetNames": [
         "Stage",
