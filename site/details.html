@@ -87,7 +87,7 @@ nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; 
         <button class="work-media__animation-frame" type="button" aria-haspopup="dialog" aria-controls="work-gallery" data-work-gallery-open aria-label="場面画像を拡大して見る">
           <picture>
             <source media="(prefers-reduced-motion: reduce)" srcset="{{thumbnailPath}}card-scenes/01.webp">
-            <img src="{{thumbnailPath}}card-scenes.gif" alt="地震安全チュートリアルのタイトル、授業中の教室、ゆれる教室、頭を守る行動の4画面が切り替わるアニメーション" loading="lazy" decoding="async">
+            <img src="{{thumbnailPath}}card-scenes.gif" alt="授業中の教室、「地震だ！」と気づく児童、ゆれる教室、頭を守る行動の4画面が切り替わるアニメーション" loading="lazy" decoding="async">
           </picture>
         </button>
         <figcaption>GIFアニメ：Hiroya Kubo（<a href="https://kubohiroya.github.io/turbowarp-kamishibai-samples/CARD_SCENES.md">利用条件</a>）</figcaption>
@@ -101,19 +101,19 @@ nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; 
           <div class="work-carousel__stage">
             <button class="work-carousel__nav" type="button" data-work-carousel-previous aria-label="前の場面">‹</button>
             <figure class="work-carousel__slide" id="earthquake-carousel-slide" role="tabpanel" aria-labelledby="earthquake-carousel-tab-1">
-              <img class="work-carousel__image" data-work-carousel-image src="{{thumbnailPath}}card-scenes/01.webp" alt="App 4.0.76のタイトル画面" decoding="async">
+              <img class="work-carousel__image" data-work-carousel-image src="{{thumbnailPath}}card-scenes/01.webp" alt="教室で授業中の児童" decoding="async">
               <figcaption class="work-carousel__caption">
-                <span data-work-carousel-caption>App 4.0.76のタイトル</span>
+                <span data-work-carousel-caption>授業中の教室</span>
                 <span class="work-carousel__counter" aria-hidden="true" data-work-carousel-counter>1 / 4</span>
               </figcaption>
             </figure>
             <button class="work-carousel__nav" type="button" data-work-carousel-next aria-label="次の場面">›</button>
           </div>
           <div class="work-carousel__tabs" role="tablist" aria-label="スクリーンショットを選択">
-            <button class="work-carousel__tab" id="earthquake-carousel-tab-1" type="button" role="tab" aria-controls="earthquake-carousel-slide" aria-selected="true" tabindex="0" data-work-carousel-index="0" aria-label="1枚目：App 4.0.76のタイトル">
+            <button class="work-carousel__tab" id="earthquake-carousel-tab-1" type="button" role="tab" aria-controls="earthquake-carousel-slide" aria-selected="true" tabindex="0" data-work-carousel-index="0" aria-label="1枚目：授業中の教室">
               <img src="{{thumbnailPath}}card-scenes/01.webp" alt="" loading="lazy" decoding="async">
             </button>
-            <button class="work-carousel__tab" id="earthquake-carousel-tab-2" type="button" role="tab" aria-controls="earthquake-carousel-slide" aria-selected="false" tabindex="-1" data-work-carousel-index="1" aria-label="2枚目：授業中の教室">
+            <button class="work-carousel__tab" id="earthquake-carousel-tab-2" type="button" role="tab" aria-controls="earthquake-carousel-slide" aria-selected="false" tabindex="-1" data-work-carousel-index="1" aria-label="2枚目：ゆれに気づく">
               <img src="{{thumbnailPath}}card-scenes/02.webp" alt="" loading="lazy" decoding="async">
             </button>
             <button class="work-carousel__tab" id="earthquake-carousel-tab-3" type="button" role="tab" aria-controls="earthquake-carousel-slide" aria-selected="false" tabindex="-1" data-work-carousel-index="2" aria-label="3枚目：地震の発生">
@@ -123,8 +123,8 @@ nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; 
               <img src="{{thumbnailPath}}card-scenes/04.webp" alt="" loading="lazy" decoding="async">
             </button>
           </div>
-          <span class="work-carousel__status" role="status" aria-live="polite" data-work-carousel-status>1 / 4：App 4.0.76のタイトル</span>
-          <script type="application/json" data-work-carousel-data>[{"src":"{{thumbnailPath}}card-scenes/01.webp","alt":"App 4.0.76のタイトル画面","caption":"App 4.0.76のタイトル"},{"src":"{{thumbnailPath}}card-scenes/02.webp","alt":"教室で授業中の児童","caption":"授業中の教室"},{"src":"{{thumbnailPath}}card-scenes/03.webp","alt":"ゆれ始めた教室の児童","caption":"地震の発生"},{"src":"{{thumbnailPath}}card-scenes/04.webp","alt":"丈夫な机の下で両手で頭を守る児童","caption":"机の下で頭を守る"}]</script>
+          <span class="work-carousel__status" role="status" aria-live="polite" data-work-carousel-status>1 / 4：授業中の教室</span>
+          <script type="application/json" data-work-carousel-data>[{"src":"{{thumbnailPath}}card-scenes/01.webp","alt":"教室で授業中の児童","caption":"授業中の教室"},{"src":"{{thumbnailPath}}card-scenes/02.webp","alt":"ゆれに気づき「地震だ！」と声を上げる児童","caption":"ゆれに気づく"},{"src":"{{thumbnailPath}}card-scenes/03.webp","alt":"ゆれ始めた教室の児童","caption":"地震の発生"},{"src":"{{thumbnailPath}}card-scenes/04.webp","alt":"丈夫な机の下で両手で頭を守る児童","caption":"机の下で頭を守る"}]</script>
         </div>
       </dialog>
     </section>

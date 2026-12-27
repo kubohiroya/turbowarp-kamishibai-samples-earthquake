@@ -1,14 +1,11 @@
 {
   "formatVersion": 1,
-  "capturedAt": "2026-12-11",
-  "captureUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.86-1cd6fe6/web-4.0/",
-  "captureProjectUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.86-1cd6fe6/tutorial-4.0.sb3",
-  "sourceCommit": "1cd6fe601ecd59450d366d929c1c49f30698bf76",
-  "method": "App 4.0.86の生成済みWeb版をChromiumで開き、記録した構図を使って4場面を撮影。",
+  "capturedAt": "2026-12-27",
+  "captureUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.132-1840892/web-4.0/",
+  "captureProjectUrl": "https://kubohiroya.github.io/turbowarp-kamishibai-samples-earthquake/editions/app-4.0.132-1840892/tutorial-4.0.sb3",
+  "sourceCommit": "1840892a234abe21183bdcf01d163ce77437d0d5",
+  "method": "App 4.0.132の生成済みWeb版をChromiumで開き、1・3・4枚目は記録した構図で、2枚目は台本を実際に再生して「地震だ！」のせりふの場面を撮影。タイトル画面は使わない。",
   "frames": [
-    {
-      "title": true
-    },
     {
       "stage": "Classroom",
       "actors": [
@@ -20,6 +17,20 @@
           "scale": 58
         }
       ]
+    },
+    {
+      "playback": "earthquake",
+      "stage": "Classroom",
+      "actors": [
+        {
+          "name": "Student",
+          "skin": "StudentReady",
+          "x": -90,
+          "y": -55,
+          "scale": 58
+        }
+      ],
+      "say": "地震だ！"
     },
     {
       "stage": "EarthquakeClassroom",
@@ -62,29 +73,29 @@
     "stories/tutorial/project.source.json": "2d3c170256724eff03637127dac4ce18b17393ea144aae5a06842027080adf79",
     "stories/tutorial/protect-head.svg": "e128724b4f82e059832ba56a3eff1f8df8f04177b37fb2b02215397c114cfce7",
     "stories/tutorial/student-ready.svg": "287d34ac83bbaefbf737c2af8d3396df1f49b3e10089d6787d9204a353af3f21",
-    "site/thumbnails/capture-inputs/app-release.json": "c2c052de83e16ac912235d6cbab9525249ce3e3eba483d377624de0c647ee315",
-    "site/thumbnails/capture-inputs/stories/tutorial/starter.kamishibai.yaml": "96466175858106923d05bf9bf309144444d0996b16c552d343c49de4b04b835f",
-    "site/thumbnails/capture-inputs/stories/tutorial/story.kamishibai.yaml": "928908ac932cd256f69ed2530e6906ce0b7129b96114f133d88348ddaa050735",
-    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-artifacts.lock.json": "079b697aac29c28c8ff86f41e22e8a7b80cf9367ed19c4aff9ae126fef139fa5",
-    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-web-artifacts.lock.json": "2c8c196d8ec16b9e7c24209369a27755f1d48b51a10e28b9b6a24d57259f4f3e"
+    "site/thumbnails/capture-inputs/app-release.json": "c9b317c593b13002560c8e721c157008930909571413615ef89ecdb37f282558",
+    "site/thumbnails/capture-inputs/stories/tutorial/starter.kamishibai.yaml": "5b2ce4b797955e3bf1af7812bae51a52d40ebf09eca803f7aa7c7e21754f14ad",
+    "site/thumbnails/capture-inputs/stories/tutorial/story.kamishibai.yaml": "a79134bd5acf9257839f7f4e0f859c013130535bfbf5dc676826420035c03a70",
+    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-artifacts.lock.json": "f2fb9ea8c568c67247b88e4cfb9c86ada1764dbf137a9dba245b29615a0ae00c",
+    "site/thumbnails/capture-inputs/stories/tutorial/dsl4-web-artifacts.lock.json": "49eff8ff5b993e46e810f3b7e4ad56ef886383e03041b6b9fc7b5197eba9dbc4"
   },
   "files": {
-    "card-scenes.gif": "fbbd3c8a14d4d5a4f2881168c9835d52e48232336c55b038108fc7852dfeda6c",
-    "card-scenes/01.webp": "9dc7f09f4b10ca075fe03d8092b1801b89c4977d9e54f2b4a18282933121f979",
-    "card-scenes/02.webp": "262f2d67068cb40fa8716cedd6e4e3ecfad3b4fdcb214aa1466b911a91b50cdf",
-    "card-scenes/03.webp": "aecb10cca3e1506b8b721e3fb0eab8d045319b8a7660059c6ac0e91979224bce",
-    "card-scenes/04.webp": "96c81c5bcf5cfef8b1f07b4845cd4e2fe7a8afb39c90bb0229c3341d266c17bd"
+    "card-scenes.gif": "6e74bc29d05eef2bb8110a5acdff2e33b1510001c15a1e3867e22e78969ed49c",
+    "card-scenes/01.webp": "791b64357f54b90638345313151251a48bcf8f91772a4bae555de54624f787f4",
+    "card-scenes/02.webp": "6f9177b6f77065c5ded0a6624ef9c891a8ab0ac26d126d3c818ae20306e238e5",
+    "card-scenes/03.webp": "4c33fbe2d7d8c14a85410add493e0c19390b8b4083a6bb62c2e111c3dde812e1",
+    "card-scenes/04.webp": "caca4779384d1b0e3ed069474ad503bc5048caa1f6d851edd835e65dca6f3fcd"
   },
   "captureArtifacts": {
     "playback": {
       "path": "tutorial-4.0.sb3",
-      "size": 7577016,
-      "sha256": "2b728c51087e8f30e79a17bdee990a91f62271475b32412b9182f352926dd8fc"
+      "size": 7637584,
+      "sha256": "90ebafd555d66240a0c38115b21bf66266abbb22fce823dad7e1576d1d245853"
     },
     "web": {
       "path": "web-4.0/index.html",
-      "size": 15947617,
-      "sha256": "894c267b60ec35ff76e84534e2a61d2b38a4493c8bcdf6d479fa89cbe3ff8b86"
+      "size": 16200926,
+      "sha256": "af4900007d8d2019ebc7608ec49e24fc1b2117366b99aaeda183cd23b4194cde"
     }
   }
 }
