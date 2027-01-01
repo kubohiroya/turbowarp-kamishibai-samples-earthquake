@@ -1,0 +1,82 @@
+{
+  "enabled": true,
+  "publicPath": "web-4.0/",
+  "input": {
+    "profile": "dsl4-offline",
+    "path": "tutorial-4.0.sb3",
+    "size": 7637584,
+    "sha256": "90ebafd555d66240a0c38115b21bf66266abbb22fce823dad7e1576d1d245853"
+  },
+  "output": {
+    "path": "web-4.0/index.html",
+    "contentType": "text/html",
+    "size": 16200926,
+    "sha256": "af4900007d8d2019ebc7608ec49e24fc1b2117366b99aaeda183cd23b4194cde"
+  },
+  "packager": {
+    "package": "@turbowarp/packager",
+    "version": "3.13.0",
+    "options": {
+      "target": "html",
+      "autoplay": true,
+      "app": {
+        "windowTitle": "地震だ！頭を守ろう DSL 4.0 | TurboWarp紙芝居"
+      },
+      "cloudVariables": {
+        "mode": "disabled"
+      },
+      "bakeExtensions": true,
+      "packagedRuntime": false
+    },
+    "projectExtensions": [
+      {
+        "id": "kubohiroyakamishibai4",
+        "source": "input-sb3-data-url",
+        "sha256": "085ea8332e1807c690137a729f8318233b0621b46214986e464078b73940bf63"
+      }
+    ],
+    "scratchRender": {
+      "repository": "kubohiroya/scratch-render",
+      "commit": "1fa6cc7d23e12aabf8db16e8e3ce400538f44165",
+      "upstreamPullRequest": 21,
+      "readbackContext": "willReadFrequently"
+    }
+  },
+  "scriptMode": "embedded",
+  "assets": "embedded",
+  "audioUnlock": {
+    "enabled": true,
+    "events": [
+      "pointerdown",
+      "pointerup",
+      "touchend",
+      "mousedown",
+      "click",
+      "keydown"
+    ],
+    "lifecycleEvents": [
+      "visibilitychange",
+      "pageshow"
+    ],
+    "verification": {
+      "strategy": "state-and-clock",
+      "clockCheckDelayMs": 250,
+      "primesOutput": true
+    }
+  },
+  "allowedOnlineDependencies": [],
+  "runtimeCapabilities": [
+    {
+      "capability": "camera",
+      "purpose": "同梱済みモデルによるポーズ認識"
+    },
+    {
+      "capability": "audio",
+      "purpose": "組み込み済み成功音の再生"
+    }
+  ],
+  "reproducibility": {
+    "runs": 2,
+    "identical": true
+  }
+}
