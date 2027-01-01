@@ -4,12 +4,13 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-import {readDsl4StoryConfig} from './story-config.ts';
+import {readDsl4StoryConfig} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
+import {vendoredExtensionsDirectory} from './app-dependency.ts';
 import {
   buildTutorialDsl4,
   createTutorialPublicSurfaces,
 } from './build-tutorial-dsl4.ts';
-import {buildPackagedWeb} from './build-packaged-web.ts';
+import {buildPackagedWeb} from '@kubohiroya/turbowarp-kamishibai-work-tools/build-packaged-web';
 
 const projectRoot = fileURLToPath(new URL('../', import.meta.url));
 const storyDirectory = path.join(projectRoot, 'stories/tutorial');
@@ -25,6 +26,7 @@ const config = await readDsl4StoryConfig(storyDirectory);
 const temporary = await mkdtemp(path.join(tmpdir(), 'earthquake-update-'));
 try {
   const web = await buildPackagedWeb({
+    vendoredExtensionsDirectory,
     inputSb3Path: build.outputPath,
     outputSampleDirectory: temporary,
     rawWebConfig: config.web,

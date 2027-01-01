@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import {cp, mkdir, readFile, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 
-import {publishLatestPages} from './latest-pages.ts';
-import {publishEditionPages, renderEditionHistory} from './edition-pages.ts';
-import {readPreviousEditions} from './previous-pages.ts';
-import {retainPreviousPages} from './retain-pages.ts';
-import {readThumbnailGallery} from './thumbnail-gallery.ts';
-import {projectRoot, readAppRelease} from './app-dependency.ts';
+import {publishLatestPages} from '@kubohiroya/turbowarp-kamishibai-work-tools/latest-pages';
+import {publishEditionPages, renderEditionHistory} from '@kubohiroya/turbowarp-kamishibai-work-tools/edition-pages';
+import {readPreviousEditions} from '@kubohiroya/turbowarp-kamishibai-work-tools/previous-pages';
+import {retainPreviousPages} from '@kubohiroya/turbowarp-kamishibai-work-tools/retain-pages';
+import {readThumbnailGallery} from '@kubohiroya/turbowarp-kamishibai-work-tools/thumbnail-gallery';
+import {projectRoot, readAppRelease, work} from './app-dependency.ts';
 import {renderEditorButton} from './editor-button.ts';
 
 const publication = JSON.parse(await readFile(path.join(projectRoot, 'site/publication.json'), 'utf8')) as {
@@ -20,7 +20,7 @@ const publication = JSON.parse(await readFile(path.join(projectRoot, 'site/publi
   workSourceCommit: string;
 };
 const thumbnails = await readThumbnailGallery(projectRoot);
-const previousEditions = await readPreviousEditions(projectRoot);
+const previousEditions = await readPreviousEditions(work);
 const pages = path.join(projectRoot, 'dist/pages');
 const output = path.join(pages, publication.edition);
 const built = path.join(projectRoot, 'dist/stories', publication.story);
@@ -52,7 +52,7 @@ await cp(built, output, {recursive: true});
 await cp(path.join(projectRoot, 'LICENSE'), path.join(output, 'LICENSE'));
 await cp(path.join(projectRoot, 'site/publication.json'), path.join(output, 'publication.json'));
 await writeFile(path.join(output, 'index.html'), html);
-await retainPreviousPages(projectRoot, pages);
+await retainPreviousPages(work, pages);
 await publishEditionPages(pages, publication, previousEditions, 'web-4.0/index.html');
 
 for (const [page, directory] of [[html, output], [details, pages]] as const) {
@@ -65,6 +65,6 @@ for (const [page, directory] of [[html, output], [details, pages]] as const) {
 await writeFile(path.join(pages, '.nojekyll'), '');
 await writeFile(path.join(pages, 'index.html'), details);
 
-await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く', thumbnails.href);
+await publishLatestPages(pages, publication.edition, ['tutorial-4.0.sb3'], '地震だ！頭を守ろうの作品ページを開く', {galleryPath: thumbnails.href});
 
 await publishLoaderProjects(pages, publication.publicUrl, (await readAppRelease()).version, ['dsl4-artifacts.lock.json']);
