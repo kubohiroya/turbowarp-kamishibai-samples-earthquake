@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import {copyFile, cp, mkdir, readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 
-import {projectRoot} from './app-dependency.ts';
-import {buildPackagedWeb, type PackagedWebResult} from './build-packaged-web.ts';
+import {projectRoot, vendoredExtensionsDirectory} from './app-dependency.ts';
+import {buildPackagedWeb, type PackagedWebResult} from '@kubohiroya/turbowarp-kamishibai-work-tools/build-packaged-web';
 import {buildTutorialDsl4} from './build-tutorial-dsl4.ts';
-import {readTutorialStoryConfig} from './story-config.ts';
+import {readTutorialStoryConfig} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 import {verifyTutorialCandidate} from './verify-tutorial-dsl4.ts';
 
 const sourceDirectory = path.join(projectRoot, 'stories/tutorial');
@@ -17,6 +17,7 @@ const build = await buildTutorialDsl4({
   verifyCommittedOutput: false,
 });
 const web = await buildPackagedWeb({
+  vendoredExtensionsDirectory,
   inputSb3Path: build.outputPath,
   outputSampleDirectory: outputDirectory,
   rawWebConfig: config.web,

@@ -8,21 +8,24 @@
   "engines": {
     "node": ">=24"
   },
+  "kamishibaiWork": {
+    "repository": "kubohiroya/turbowarp-kamishibai-samples-earthquake"
+  },
   "scripts": {
     "fetch:inputs": "node scripts/fetch-release-inputs.ts",
     "build": "node scripts/build-publication.ts",
-    "pack:publication": "node scripts/pack-work-publication.ts tutorial-earthquake-safety stories/tutorial dist/stories/tutorial .tmp/publication",
+    "pack:publication": "kamishibai-work-tools pack-publication tutorial-earthquake-safety stories/tutorial dist/stories/tutorial .tmp/publication",
     "update:locks": "node scripts/update-tutorial-dsl4.ts",
-    "previous-pages:status": "node scripts/previous-pages.ts status",
-    "previous-pages:record": "node scripts/release-previous-pages.ts --record",
-    "previous-pages:publish": "node scripts/previous-pages.ts publish"
+    "previous-pages:status": "kamishibai-work-tools previous-pages status",
+    "previous-pages:record": "kamishibai-work-tools previous-pages record",
+    "previous-pages:publish": "kamishibai-work-tools previous-pages publish"
   },
   "dependencies": {
     "fflate": "0.8.4"
   },
   "devDependencies": {
     "@kubohiroya/sb3-toolchain": "^0.39.0",
-    "@kubohiroya/turbowarp-kamishibai-work-tools": "0.1.0",
+    "@kubohiroya/turbowarp-kamishibai-work-tools": "0.3.0",
     "@kubohiroya/turbowarp-sb3-save-format": "0.8.6",
     "@turbowarp/packager": "3.13.0",
     "playwright": "1.65.1",

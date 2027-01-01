@@ -7,14 +7,14 @@ import {pathToFileURL, fileURLToPath} from 'node:url';
 import {strFromU8, unzipSync} from 'fflate';
 import {parse} from 'yaml';
 
-import {readDsl4StoryConfig} from './story-config.ts';
-import type {PackagedWebResult} from './build-packaged-web.ts';
+import {readDsl4StoryConfig} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
+import type {PackagedWebResult} from '@kubohiroya/turbowarp-kamishibai-work-tools/build-packaged-web';
 import {
   createTutorialPublicSurfaces,
   type TutorialArtifactLock,
 } from './build-tutorial-dsl4.ts';
 import type {ScratchProject} from './scratch.ts';
-import type {DependencyRecord} from './story-config.ts';
+import type {DependencyRecord} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 
 const defaultProjectRoot = fileURLToPath(new URL('../', import.meta.url));
 
