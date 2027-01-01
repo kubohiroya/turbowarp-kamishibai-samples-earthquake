@@ -1,3 +1,5 @@
-import {fetchAppAndReleaseInputs} from './app-and-release-inputs.ts';
+import {projectRoot} from './app-dependency.ts';
+import {fetchAppAndReleaseInputs} from '@kubohiroya/turbowarp-kamishibai-work-tools/fetch-pinned-files';
 
-await fetchAppAndReleaseInputs();
+const count = await fetchAppAndReleaseInputs(projectRoot);
+process.stdout.write(`Verified ${count} pinned release inputs.\n`);

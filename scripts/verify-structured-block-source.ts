@@ -4,10 +4,10 @@ import {runInNewContext} from 'node:vm';
 import {strFromU8} from 'fflate';
 import {parse} from 'yaml';
 
-import {readBlockProjectExtensions} from './block-project-extensions.ts';
+import {readBlockProjectExtensions} from '@kubohiroya/turbowarp-kamishibai-work-tools/block-project-extensions';
 import {assertEmbeddedYamlBlockSource} from './migrate-embedded-yaml.ts';
-import type {Dsl4Story} from './dsl4.ts';
-import type {ScratchBlock, ScratchProject} from './scratch.ts';
+import type {Dsl4Story} from '@kubohiroya/turbowarp-kamishibai-work-tools/dsl4-story';
+import type {ScratchBlock, ScratchProject} from '@kubohiroya/turbowarp-kamishibai-work-tools/scratch-project';
 
 const baseDefinitionOpcodes = [
   'asset',

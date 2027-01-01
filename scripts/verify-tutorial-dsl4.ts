@@ -13,7 +13,7 @@ import {
   createTutorialPublicSurfaces,
   type TutorialArtifactLock,
 } from './build-tutorial-dsl4.ts';
-import type {ScratchProject} from './scratch.ts';
+import type {ScratchProject} from '@kubohiroya/turbowarp-kamishibai-work-tools/scratch-project';
 import type {DependencyRecord} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 
 const defaultProjectRoot = fileURLToPath(new URL('../', import.meta.url));

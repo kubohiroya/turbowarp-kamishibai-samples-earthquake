@@ -17,16 +17,17 @@ import {appBasePath} from './app-dependency.ts';
 import {requireFresh} from '@kubohiroya/turbowarp-kamishibai-work-tools/artifact-freshness';
 import {readDsl4StoryConfig} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 import {buildEditableBlockSource} from './build-dsl4-block-source.ts';
-import {resolveBlockAuthoringBuilder} from './block-authoring-builder.ts';
+import {appCheckoutDirectory, resolveAppCheckout} from '@kubohiroya/turbowarp-kamishibai-work-tools/app-checkout';
 import type {PackagedWebResult} from '@kubohiroya/turbowarp-kamishibai-work-tools/build-packaged-web';
-import type {Dsl4Story} from './dsl4.ts';
-import type {ScratchProject} from './scratch.ts';
+import type {Dsl4Story} from '@kubohiroya/turbowarp-kamishibai-work-tools/dsl4-story';
+import type {ScratchProject} from '@kubohiroya/turbowarp-kamishibai-work-tools/scratch-project';
 import {verifyStructuredBlockSource} from './verify-structured-block-source.ts';
 import type {DependencyRecord, Dsl4StoryConfig, Dsl4Limits} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 import {assertSameBytes} from '@kubohiroya/turbowarp-kamishibai-work-tools/same-bytes';
 import {arrangeSb3} from './arrange-sb3.ts';
 import {showScriptAsBlocks} from './show-script-as-blocks.ts';
-import {layOutStageScripts, stageLayoutPath} from './stage-layout.ts';
+import {estimateSize, placeSettingsHats} from './settings-hat-layout.ts';
+import {layOutStageScripts, stageLayoutPath} from '@kubohiroya/turbowarp-kamishibai-work-tools/stage-layout';
 
 interface SourceStructure {
   assetIds: string[];
@@ -393,7 +394,7 @@ export async function buildTutorialDsl4({
   writeLock = false,
 }: BuildTutorialDsl4Options = {}): Promise<BuildTutorialDsl4Result> {
   const config = await readDsl4StoryConfig(storyDirectory);
-  const blockAuthoring = await resolveBlockAuthoringBuilder();
+  const blockAuthoring = resolveAppCheckout(appCheckoutDirectory(projectRoot), {runtime: config.runtime});
   assert.equal(config.formatVersion, 1);
   assert.equal(config.status, config.publication?.enabled ? 'published' : 'candidate');
   const limits = config.limits as Dsl4Limits;
@@ -504,15 +505,19 @@ export async function buildTutorialDsl4({
       ],
       {cwd: blockAuthoring.root},
     );
-    await simplifyPublishedDsl4Blocks(blocksPath, blockAuthoring.root, blockAuthoring.identity.sourceSections ?? false, storyDirectory);
+    await simplifyPublishedDsl4Blocks(blocksPath, blockAuthoring.root, blockAuthoring.identity.sourceSections, storyDirectory);
     const blocksBytes = await layOutStageScripts(await buildEditableBlockSource(
       blocksPath,
       path.join(temporaryDirectory, 'editable-block-source'),
       canonicalBytes,
-      blockAuthoring.refreshRuntime,
       blockAuthoring.root,
       sourceName,
-    ), {layoutPath: stageLayoutPath(storyDirectory, config.blocksOutput as string), writeLock});
+    ), {
+      layoutPath: stageLayoutPath(storyDirectory, config.blocksOutput as string), writeLock, arrange: arrangeSb3,
+      // The published layout uses estimated sizes, not the ones the editor draws.
+      placeScripts: (blocks, _sizeOf, positionOf) =>
+        placeSettingsHats(blocks, (id) => estimateSize(blocks, id), positionOf),
+    });
     const blocksProject = inspectBlockProject(blocksBytes, sourceBytes.toString('utf8'));
     const archives = await buildArchives(config);
     const inputPaths = [
