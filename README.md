@@ -29,7 +29,7 @@ node scripts/stage-pages.ts
 
 過去の公開版は、`legacy/pages-<版ID>` ブランチに残した公開時のスナップショットを GitHub Actions で ZIP にし、GitHub Release（`pages-<日付>-<ハッシュ>`）に保存します。Pages には現行版と、各公開版の案内ページとメタデータ（`/<版ID>/`・`/<版ID>/metadata.json`）だけを配信し、旧版の URL は案内ページへ転送します。ただし、docs の教材・ガイドやサンプル集のカタログが直接参照している版は、`site/previous-pages.json` の `retainUrl` で Pages に残します。
 
-退役した版の ZIP は、手作業で添付しません。保存用ブランチを push してから `pnpm previous-pages:record` で名前・サイズ・SHA-256・URL を記録します。プルリクエストの検査が同じ ZIP を作れることを確かめ、`main` へのマージ後に GitHub Actions が Release を作って添付し、そのあとページを公開します。
+配布する SB3 と退役した版の ZIP は、手作業で添付しません。作り直した SB3 がある状態で `pnpm release:record` を実行し、配布先・サイズ・SHA-256 を記録してから PR を出します。`main` へのマージ後、GitHub Actions（`.github/workflows/release.yml`）が同じファイルを作り直し、記録と一致したときだけ GitHub Release に公開して、その後に Pages を更新します。公開済みのファイルは置き換えません。過去の公開版を記録するときは、先に保存用ブランチ `legacy/pages-<版ID>` を push します。
 
 ### 作品ごとの版更新
 

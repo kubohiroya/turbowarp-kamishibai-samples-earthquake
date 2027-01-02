@@ -16,6 +16,7 @@
     "build": "node scripts/build-publication.ts",
     "pack:publication": "kamishibai-work-tools pack-publication tutorial-earthquake-safety stories/tutorial dist/stories/tutorial .tmp/publication",
     "update:locks": "node scripts/update-tutorial-dsl4.ts",
+    "release:record": "node scripts/release-files.ts record",
     "previous-pages:status": "kamishibai-work-tools previous-pages status",
     "previous-pages:record": "kamishibai-work-tools previous-pages record",
     "previous-pages:publish": "kamishibai-work-tools previous-pages publish"
