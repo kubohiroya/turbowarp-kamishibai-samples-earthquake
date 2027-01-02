@@ -138,6 +138,12 @@
     "repository": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake.git",
     "ref": "legacy/pages-app-4.0.132-1840892",
     "commit": "cc5cbd4f75839a19d3c43c3859984889b526afcc",
-    "edition": "editions/app-4.0.132-1840892"
+    "edition": "editions/app-4.0.132-1840892",
+    "archive": {
+      "name": "pages-app-4.0.132-1840892.zip",
+      "size": 31161425,
+      "sha256": "89f2b5946b9b884e22f868f87bf8cace2a005fbcc49a2e09d3e288624b598574",
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-samples-earthquake/releases/download/pages-20270102-f904014e/pages-app-4.0.132-1840892.zip"
+    }
   }
 ]
