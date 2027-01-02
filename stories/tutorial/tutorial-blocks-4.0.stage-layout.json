@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generator": "TurboWarp Plus editor workspace.cleanUp()",
+  "generator": "TurboWarp Plus editor workspace.cleanUp(), scripts beside their settings",
   "scripts": {
     "dsl4SourceBlock1": {
       "x": 48,
