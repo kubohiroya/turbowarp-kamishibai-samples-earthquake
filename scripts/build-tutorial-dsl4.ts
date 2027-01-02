@@ -1,6 +1,4 @@
-import {installReturnToTitle} from './install-return-to-title.ts';
 import publication from '../site/publication.json' with {type: 'json'};
-import {simplifyPublishedDsl4Blocks} from './simplify-published-dsl4-blocks.ts';
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
@@ -13,20 +11,16 @@ import {createDeterministicSb3, importSb3} from '@kubohiroya/sb3-toolchain';
 import {strFromU8, unzipSync, zipSync} from 'fflate';
 import {parse} from 'yaml';
 
-import {appBasePath} from './app-dependency.ts';
+import {appBasePath, loadWorkSb3} from './app-dependency.ts';
 import {requireFresh} from '@kubohiroya/turbowarp-kamishibai-work-tools/artifact-freshness';
 import {readDsl4StoryConfig} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
-import {buildEditableBlockSource} from './build-dsl4-block-source.ts';
 import {appCheckoutDirectory, resolveAppCheckout} from '@kubohiroya/turbowarp-kamishibai-work-tools/app-checkout';
 import type {PackagedWebResult} from '@kubohiroya/turbowarp-kamishibai-work-tools/build-packaged-web';
 import type {Dsl4Story} from '@kubohiroya/turbowarp-kamishibai-work-tools/dsl4-story';
 import type {ScratchProject} from '@kubohiroya/turbowarp-kamishibai-work-tools/scratch-project';
-import {verifyStructuredBlockSource} from './verify-structured-block-source.ts';
 import type {DependencyRecord, Dsl4StoryConfig, Dsl4Limits} from '@kubohiroya/turbowarp-kamishibai-work-tools/story-config';
 import {assertSameBytes} from '@kubohiroya/turbowarp-kamishibai-work-tools/same-bytes';
-import {arrangeSb3} from './arrange-sb3.ts';
-import {showScriptAsBlocks} from './show-script-as-blocks.ts';
-import {estimateSize, placeSettingsHats} from './settings-hat-layout.ts';
+import {sb3Arranger} from './arrange-sb3.ts';
 import {layOutStageScripts, stageLayoutPath} from '@kubohiroya/turbowarp-kamishibai-work-tools/stage-layout';
 
 interface SourceStructure {
@@ -248,7 +242,7 @@ function inspectProject(sb3Bytes: Uint8Array): ProjectInspection {
 }
 
 /** Inspect the final schema block view together with its canonical named source. */
-function inspectBlockProject(sb3Bytes: Uint8Array, sourceText: string): ProjectInspection {
+function inspectBlockProject(sb3Bytes: Uint8Array): ProjectInspection {
   const archive = unzipSync(new Uint8Array(sb3Bytes));
   const project = JSON.parse(strFromU8(archive['project.json'] as Uint8Array)) as ScratchProject;
   const stage = project.targets.find((target) => target.name === 'Stage');
@@ -259,7 +253,6 @@ function inspectBlockProject(sb3Bytes: Uint8Array, sourceText: string): ProjectI
     'The block source project must keep the tutorial targets.',
   );
   assert(project.extensions?.includes('kubohiroyakamishibai4'));
-  verifyStructuredBlockSource(project, sourceText);
   const component =
     project.extensionStorage?.kubohiroyakamishibai4?.components?.kubohiroyakamishibairuntime4;
   assert.equal(
@@ -440,6 +433,12 @@ export async function buildTutorialDsl4({
     );
   }
 
+  const {
+    assertStoryBlocks, embedBlockDocuments, estimateSize, installReturnToTitle, installStoryAssets,
+    placeSettingsHats, showScriptAsBlocks, simplifyBlocks,
+  } = await loadWorkSb3(blockAuthoring.root);
+  const arrangeSb3 = await sb3Arranger(blockAuthoring.root);
+
   const temporaryDirectory = await mkdtemp(path.join(tmpdir(), 'tutorial-dsl4-'));
   try {
     const importedBase = path.join(temporaryDirectory, 'base-source');
@@ -484,7 +483,6 @@ export async function buildTutorialDsl4({
     // Open the distributed story as blocks; the embedded YAML and its playback stay the same.
     const canonicalBytes = arrangeSb3(await showScriptAsBlocks(
       await canonicalizeSb3(builtPath, path.join(temporaryDirectory, 'canonical-source')),
-      kamishibaiRoot,
     ));
     const project = inspectProject(canonicalBytes);
     const blocksPath = path.join(temporaryDirectory, 'block-source.sb3');
@@ -505,20 +503,19 @@ export async function buildTutorialDsl4({
       ],
       {cwd: blockAuthoring.root},
     );
-    await simplifyPublishedDsl4Blocks(blocksPath, blockAuthoring.root, blockAuthoring.identity.sourceSections, storyDirectory);
-    const blocksBytes = await layOutStageScripts(await buildEditableBlockSource(
-      blocksPath,
-      path.join(temporaryDirectory, 'editable-block-source'),
-      canonicalBytes,
-      blockAuthoring.root,
-      sourceName,
+    const simplified = await simplifyBlocks(await readFile(blocksPath), {
+      assetRoot: storyDirectory, sourceSections: blockAuthoring.identity.sourceSections,
+    });
+    const blocksBytes = await layOutStageScripts(await embedBlockDocuments(
+      await installStoryAssets(simplified.archive, canonicalBytes), {entryFile: sourceName},
     ), {
       layoutPath: stageLayoutPath(storyDirectory, config.blocksOutput as string), writeLock, arrange: arrangeSb3,
       // The published layout uses estimated sizes, not the ones the editor draws.
       placeScripts: (blocks, _sizeOf, positionOf) =>
         placeSettingsHats(blocks, (id) => estimateSize(blocks, id), positionOf),
     });
-    const blocksProject = inspectBlockProject(blocksBytes, sourceBytes.toString('utf8'));
+    await assertStoryBlocks(blocksBytes, sourceBytes.toString('utf8'), {storyDirectory});
+    const blocksProject = inspectBlockProject(blocksBytes);
     const archives = await buildArchives(config);
     const inputPaths = [
       sourceName,
